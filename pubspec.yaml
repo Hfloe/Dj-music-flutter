@@ -1,0 +1,36 @@
+name: dj_music_pro
+description: DJ Music Pro / HARDFMO en Flutter
+publish_to: "none"
+version: 2.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  just_audio: ^0.9.40
+  audio_service: ^0.18.15
+  audio_session: ^0.1.21
+  permission_handler: ^11.3.1
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.4
+  sensors_plus: ^6.0.1
+  file_picker: ^8.1.2
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
+    - assets/sfx/
